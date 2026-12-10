@@ -14,11 +14,6 @@ A clean analyzer (VST3): it only measures, the audio passes through unchanged. P
 - **VS:** compare with other NeuroAnaly instances on other tracks or buses (spectrum overlay and differences in the numbers). Instances see each other only inside one DAW process.
 - Resizable window. PPM and VU follow the ballistics approximately, they are not certified instruments.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroAnaly-VST3-win64-v0.2.0.zip`.
-Unzip it and copy `NeuroAnaly.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.2.0 is an early release.
