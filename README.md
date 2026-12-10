@@ -1,6 +1,6 @@
 # NeuroAnaly
 
-A clean analyzer (VST3): it only measures, the audio passes through unchanged. Free, non-commercial, part of the Neuro plugin family.
+A clean analyzer (VST3): it only measures, the audio passes through unchanged. Part of the Neuro Audio plugin family.
 
 ![NeuroAnaly](NeuroAnaly-screenshot.png)
 
@@ -24,7 +24,3 @@ Unzip it and copy `NeuroAnaly.vst3` to `C:\Program Files\Common Files\VST3\` (ad
 - Windows 64-bit, VST3 only. Version 0.2.0 is an early release.
 - Native AAX for Pro Tools is not available yet (it needs Avid developer signing).
 - The source code is not published.
-
-## License
-
-Free to use for personal and professional audio work, with no warranty. See [LICENSE.txt](LICENSE.txt). Built with JUCE and the VST3 SDK.
