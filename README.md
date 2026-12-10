@@ -18,3 +18,4 @@ A clean analyzer (VST3): it only measures, the audio passes through unchanged. P
 
 - Windows 64-bit, VST3 only. Version 0.2.0 is an early release.
 - The source code is not published.
+- Native AAX for Pro Tools is planned.
